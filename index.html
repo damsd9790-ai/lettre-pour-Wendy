@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Pour Wendy</title>
+<meta name="claude:search" content="Une petite lettre romantique interactive en violet et noir. On ouvre la lettre, les phrases se dévoilent une à une, puis on choisit sa réponse.">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <section id="accueil">
+    <h1>Wendy</h1>
+    <p>J’ai quelque chose à te dire.</p>
+    <button class="sceau" id="ouvrir" aria-label="Ouvrir la lettre">W</button>
+    <p class="signature">Touche le sceau</p>
+  </section>
+
+  <section id="lettre" hidden aria-live="polite"></section>
+
+  <section id="choix" hidden>
+    <button data-r="oui">J’ai envie qu’on en parle</button>
+    <button class="doux" data-r="temps">J’ai besoin d’un peu de temps</button>
+  </section>
+
+  <p id="reponse" hidden aria-live="polite"></p>
+  <a id="wa" class="wa" hidden target="_blank" rel="noopener">Envoyer ma réponse sur WhatsApp</a>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
